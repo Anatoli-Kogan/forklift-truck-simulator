@@ -1,0 +1,15 @@
+# Игнорируем всё в корне
+/*
+
+# Но разрешаем нужные директории (как директории)
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# Разрешаем их содержимое
+!/Assets/**
+!/Packages/**
+!/ProjectSettings/**
+
+# Оставляем сам .gitignore
+!/.gitignore
